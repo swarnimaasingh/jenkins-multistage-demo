@@ -13,6 +13,13 @@ app.get('/inventory', (req, res) => {
   res.json(inventory);
 });
 
+app.post('/inventory', (req, res) => {
+  const newItem = req.body;
+  newItem.id = inventory.length + 1;
+  inventory.push(newItem);
+  res.status(201).json(newItem);
+});
+
 app.listen(port, () => {
   console.log(`Inventory API listening at http://localhost:${port}`);
 });
