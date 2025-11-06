@@ -1,0 +1,9 @@
+- [x] Create package.json
+- [x] Create app.js
+- [x] Create __tests__/app.test.js
+- [x] Create Jenkinsfile
+- [ ] Git add and commit initial files
+- [ ] Create branches: dev, feature-api, feature-ui
+- [ ] On feature-api: add POST endpoint to app.js and commit
+- [ ] Merge feature-api into dev
+- [ ] Simulate pipeline on dev branch and output logs
